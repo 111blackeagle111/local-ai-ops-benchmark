@@ -1,6 +1,10 @@
 # Local AI Ops Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21923603.svg)](https://doi.org/10.5281/zenodo.21923603)
+
 An open, reproducible exploratory benchmark of two small local language models answering Italian Linux, SSH, Docker and DevOps prompts.
+
+Version `1.0.0` is preserved in the [GitHub release](https://github.com/111blackeagle111/local-ai-ops-benchmark/releases/tag/v1.0.0) and the immutable [Zenodo record](https://doi.org/10.5281/zenodo.21923603).
 
 ## What was tested
 

@@ -40,6 +40,6 @@ No external publication is authorized by this checklist. Every item must be revi
 - [x] Create a separate GitHub repository under `111blackeagle111`.
 - [x] Run `npm test` on the final `1.0.0` snapshot.
 - [x] Replace version `0.1.0` with the approved release version `1.0.0`.
-- [ ] Create an immutable GitHub release.
-- [ ] Archive the release with Zenodo and obtain a DOI.
-- [ ] Add GitHub release and DOI links to the Medium article.
+- [x] Create an immutable GitHub release.
+- [x] Archive the release with Zenodo and obtain a DOI.
+- [x] Add GitHub release and DOI links to the Medium article.

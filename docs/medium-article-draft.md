@@ -158,8 +158,8 @@ During publication preparation, an automatic recalculation found that the ten Ne
 
 The publication package includes the frozen dataset, all 300 included raw responses, the excluded transport-failure run, run summaries, detailed review notes, structured case-level scores, the runner, automatic verification, SHA-256 checksums and exact hashes for both model artifacts.
 
-Repository: **[github.com/111blackeagle111/local-ai-ops-benchmark](https://github.com/111blackeagle111/local-ai-ops-benchmark)**  
-Archived dataset and DOI: **[ADD ZENODO DOI]**
+Repository and release: **[github.com/111blackeagle111/local-ai-ops-benchmark/releases/tag/v1.0.0](https://github.com/111blackeagle111/local-ai-ops-benchmark/releases/tag/v1.0.0)**  
+Archived dataset and DOI: **[10.5281/zenodo.21923603](https://doi.org/10.5281/zenodo.21923603)**
 
 The next stronger version should use two blind reviewers, measure agreement, capture peak VRAM and repeat the frozen campaign independently.
 

@@ -4,6 +4,9 @@ title: "Local AI Ops Benchmark"
 type: dataset
 version: 1.0.0
 date-released: 2026-08-13
+doi: 10.5281/zenodo.21923603
+repository-code: "https://github.com/111blackeagle111/local-ai-ops-benchmark"
+url: "https://doi.org/10.5281/zenodo.21923603"
 authors:
   - given-names: "Andrea"
     family-names: "M"

@@ -19,3 +19,4 @@
 - Verified the current upstream model licenses, clarified the status of raw model responses and corrected the README aggregate difference from four to five responses.
 - Confirmed MIT for source code and CC BY 4.0 for the original dataset, annotations and documentation.
 - Added the canonical GitHub repository link to the publication draft.
+- Published immutable GitHub release `v1.0.0`, archived it with Zenodo and recorded DOI `10.5281/zenodo.21923603`.
