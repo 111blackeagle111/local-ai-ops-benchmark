@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-08-13T15-13-50-734Z",
+  "created_at": "2026-08-13T15:13:50.752Z",
+  "model": "unsloth/Qwen3-4B-GGUF",
+  "quantization": "Q4_K_M",
+  "cases_file": "cases-50.jsonl",
+  "batch": 3,
+  "repetitions": 3,
+  "distinct_cases": 10,
+  "endpoint": "http://127.0.0.1:8888",
+  "cases_total": 30,
+  "cases_completed": 0,
+  "cases_error": 30,
+  "duration_ms": 11,
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "mechanical_checks": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  "semantic_review": "pending"
+}

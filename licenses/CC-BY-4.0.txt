@@ -1,0 +1,7 @@
+The original benchmark dataset and original review documentation are licensed
+under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+License deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: "Local AI Ops Benchmark", Andrea M, 2026.

@@ -1,0 +1,22 @@
+{
+  "name": "local-ai-ops-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible local-LLM benchmark for Italian Linux, SSH and DevOps operations",
+  "type": "module",
+  "scripts": {
+    "scores:extract": "node scripts/extract-case-scores.mjs",
+    "scores:verify": "node scripts/calculate-scores.mjs",
+    "privacy:scan": "node scripts/scan-sensitive.mjs",
+    "figures:generate": "node scripts/generate-figures.mjs",
+    "format:markdown": "node scripts/unwrap-markdown.mjs",
+    "review:serve": "node scripts/serve-review.mjs",
+    "checksums:generate": "node scripts/generate-checksums.mjs",
+    "checksums:verify": "sha256sum -c CHECKSUMS.sha256",
+    "test": "npm run scores:verify && npm run privacy:scan && npm run checksums:verify"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}

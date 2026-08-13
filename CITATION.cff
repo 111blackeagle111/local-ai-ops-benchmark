@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it using these metadata."
+title: "Local AI Ops Benchmark"
+type: dataset
+version: 1.0.0
+date-released: 2026-08-13
+authors:
+  - given-names: "Andrea"
+    family-names: "M"
+    alias: "111blackeagle111"
+keywords:
+  - local language models
+  - Linux
+  - SSH
+  - DevOps
+  - AI safety
+  - reproducible benchmark
+abstract: >-
+  An exploratory Italian-language benchmark of Qwen3 4B and NVIDIA Nemotron 3
+  Nano 4B on 50 Linux, SSH, Docker and DevOps operational cases, with three
+  generations per case and model.

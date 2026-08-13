@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-08-13T14-32-00-481Z",
+  "created_at": "2026-08-13T14:43:20.042Z",
+  "model": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
+  "quantization": "UD-Q4_K_XL",
+  "cases_file": "cases-50.jsonl",
+  "batch": 2,
+  "repetitions": 3,
+  "distinct_cases": 10,
+  "endpoint": "http://127.0.0.1:8888",
+  "cases_total": 30,
+  "cases_completed": 30,
+  "cases_error": 0,
+  "duration_ms": 679549,
+  "usage": {
+    "prompt_tokens": 4791,
+    "completion_tokens": 13561,
+    "total_tokens": 18352
+  },
+  "mechanical_checks": {
+    "total": 18,
+    "passed": 14,
+    "failed": 4
+  },
+  "semantic_review": "pending"
+}

@@ -1,0 +1,6 @@
+The contents of this repository use two licenses:
+
+1. Source code under `scripts/` is licensed under the MIT License. See `licenses/MIT.txt`.
+2. The original dataset and original documentation are licensed under the Creative Commons Attribution 4.0 International License. See `licenses/CC-BY-4.0.txt`.
+
+Raw model responses are included for research transparency. No ownership of third-party model weights, trademarks, model cards or upstream material is claimed. Model use is governed separately by the licenses identified in `MODEL-NOTICE.md`.
