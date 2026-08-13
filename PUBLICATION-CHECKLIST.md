@@ -37,7 +37,7 @@ No external publication is authorized by this checklist. Every item must be revi
 
 ## Release
 
-- [ ] Create a separate GitHub repository under `111blackeagle111`.
+- [x] Create a separate GitHub repository under `111blackeagle111`.
 - [x] Run `npm test` on the final `1.0.0` snapshot.
 - [x] Replace version `0.1.0` with the approved release version `1.0.0`.
 - [ ] Create an immutable GitHub release.

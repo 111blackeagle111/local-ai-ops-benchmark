@@ -18,3 +18,4 @@
 - Added a charset-aware local review server so UTF-8 punctuation renders correctly during BrowserOS validation.
 - Verified the current upstream model licenses, clarified the status of raw model responses and corrected the README aggregate difference from four to five responses.
 - Confirmed MIT for source code and CC BY 4.0 for the original dataset, annotations and documentation.
+- Added the canonical GitHub repository link to the publication draft.
