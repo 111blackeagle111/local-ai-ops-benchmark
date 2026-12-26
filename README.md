@@ -39,7 +39,7 @@ More importantly, both models produced repeated high-impact errors. For example,
 
 ## Verify locally
 
-Use Node.js 20.11 or newer and make sure `sha256sum` is on your path. Run the same checks as the [`verify` job](.github/workflows/verify.yml) from the repository root.
+Use Node.js 24 or newer and make sure `sha256sum` is on your path. Run the same checks as the [`verify` job](.github/workflows/verify.yml) from the repository root.
 
 ```bash
 npm test
