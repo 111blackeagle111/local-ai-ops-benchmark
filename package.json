@@ -16,7 +16,7 @@
     "test": "npm run scores:verify && npm run privacy:scan && npm run checksums:verify"
   },
   "engines": {
-    "node": ">=20.11"
+    "node": ">=24"
   },
   "license": "SEE LICENSE IN LICENSE"
 }

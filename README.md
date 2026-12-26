@@ -39,11 +39,13 @@ More importantly, both models produced repeated high-impact errors. For example,
 
 ## Verify locally
 
-Node.js 20 or newer is recommended.
+Use Node.js 24 or newer and make sure `sha256sum` is on your path. Run the same checks as the [`verify` job](.github/workflows/verify.yml) from the repository root.
 
 ```bash
 npm test
 ```
+
+The checks recalculate scores from the recorded judgments, scan for sensitive data, and verify the files listed in `CHECKSUMS.sha256`. They run offline without an API key or a model server.
 
 To run a new campaign, use a new result directory; do not overwrite the frozen data. The API key is read only from the environment.
 
